@@ -20,3 +20,11 @@ venv/
 .DS_Store
 env
 .vscode
+
+# Dumps de base de datos: nunca se versionan (estándar 19)
+*.dump
+*.sql
+*.sql.gz
+*.sql.zst
+*.pg_dump*
+backups/
